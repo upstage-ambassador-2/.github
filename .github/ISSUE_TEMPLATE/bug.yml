@@ -1,0 +1,54 @@
+name: Bug report
+description: Report reproducible malfunction or incorrect behavior.
+title: "fix(scope): "
+labels:
+  - bug
+assignees:
+  - myeolinmalchi
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issue titles must follow `type(scope): summary`.
+        Replace `scope` and summary before submitting.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is currently wrong?
+      placeholder: Describe the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps To Reproduce
+      description: List exact steps that reproduce the issue.
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+      description: What should happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual
+      description: What actually happens?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Browser, account state, API environment, logs, screenshots, or other relevant context.
+    validations:
+      required: false
+

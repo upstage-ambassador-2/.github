@@ -1,0 +1,35 @@
+name: Question
+description: Ask for a decision, clarification, or investigation.
+title: "question(scope): "
+labels:
+  - question
+assignees:
+  - myeolinmalchi
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issue titles must follow `type(scope): summary`.
+        Replace `scope` and summary before submitting.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What needs to be answered or decided?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Include links, constraints, options considered, or relevant history.
+    validations:
+      required: true
+  - type: textarea
+    id: desired-outcome
+    attributes:
+      label: Desired Outcome
+      description: What decision or answer would close this issue?
+    validations:
+      required: true
+

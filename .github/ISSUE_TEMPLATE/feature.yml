@@ -1,0 +1,53 @@
+name: Feature request
+description: Propose a new capability or user-facing improvement.
+title: "feat(scope): "
+labels:
+  - enhancement
+assignees:
+  - myeolinmalchi
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issue titles must follow `type(scope): summary`.
+        Replace `scope` and summary before submitting.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What outcome should this work create?
+      placeholder: Describe the intended result.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What should be included?
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out Of Scope
+      description: What should not be included in this issue?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: What conditions prove the issue is complete?
+      placeholder: |
+        - ...
+        - ...
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Add current behavior, constraints, links, screenshots, or implementation notes.
+    validations:
+      required: false
+

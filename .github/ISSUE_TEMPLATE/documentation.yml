@@ -1,0 +1,35 @@
+name: Documentation
+description: Request or track documentation-only work.
+title: "docs: "
+labels:
+  - documentation
+assignees:
+  - myeolinmalchi
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issue titles must follow `type(scope): summary`.
+        Use `docs(scope): summary` when a scope is useful.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What documentation outcome is needed?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Which documents, sections, or readers are affected?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: What conditions prove the documentation is complete?
+    validations:
+      required: true
+
